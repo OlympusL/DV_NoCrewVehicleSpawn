@@ -1,9 +1,9 @@
 {
-	"Id": "MOD_NAME",
+	"Id": "DV_NoCrewVehicleSpawn",
 	"Version": "1.0.0",
-	"DisplayName": "MOD_NAME",
-	"Author": "MOD_AUTHOR",
-	"EntryMethod": "MOD_NAME.Main.Load",
-	"ManagerVersion": "0.27.3",
-	"Repository": "https://raw.githubusercontent.com/OWNER/REPOSITORY/main/repository.json"
+	"DisplayName": "DV_NoCrewVehicleSpawn",
+	"Author": "OlympusL",
+	"EntryMethod": "DV_NoCrewVehicleSpawn.Main.Load",
+	"ManagerVersion": "0.32.4",
+	"Repository": "https://raw.githubusercontent.com/OlympusL/DV_NoCrewVehicleSpawn/main/repository.json"
 }
